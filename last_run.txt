@@ -1,0 +1,4 @@
+run 2027-01-02T13:52:13+00:00, sync error: no
+latitude secret: present; longitude secret: present
+latitude: parsed OK
+longitude: parsed OK
